@@ -35,6 +35,16 @@ Answer. C
   C. The struggle for financial stability
   D. The impact of growing up without a father figure
 Answer. D
-Planning 2. Create the if/else statements so that you know if you got it right or not
-Planning 3. Add a scoring system
-Planning 4. Debug
+Planning 2. Ask for name between 1 and 10 letters
+Planning 3. Struggle with indentation
+Planning 4. Test len statements
+Planning 5. Struggle with len statements because it keeps repeating
+Planning 6. Fix len statements by putting it all in a boolchoice loop until you put in a name with the right amount of letters
+Planning 7. Create the if/else statements so that you know if you got it right or not
+Planning 8. Add a scoring system
+Planning 9. Struggle To add 1 to my_number everytime I get a question right
+Planning 10. Fix it
+Planning 11. Add 2 lists answerlist = Answers that the players gave throughout the quiz. correctanswerlist = the correct answers for the quiz
+Planning 12. This works fine
+Planning 13.
+
