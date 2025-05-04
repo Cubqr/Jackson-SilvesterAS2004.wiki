@@ -46,5 +46,16 @@ Planning 9. Struggle To add 1 to my_number everytime I get a question right
 Planning 10. Fix it
 Planning 11. Add 2 lists answerlist = Answers that the players gave throughout the quiz. correctanswerlist = the correct answers for the quiz
 Planning 12. This works fine
-Planning 13.
+Planning 13. tests
+test 1: Try name over 10 characters 
+Code says to long under 10 characters please and asks you for name again
+test 2: Try name under 1 digit
+Code says to short at least 1 chaaracter please and asks you for name again
+test 3: Try a letter other than a b c d
+Code says lowercase or a b c d please and asks question again
+test 4: Try uppercase a b c d 
+Code says lowercase or a b c d please and asks question again
+test 5: Try a number
+Code says lowercase or a b c d please and asks question again
+
 
