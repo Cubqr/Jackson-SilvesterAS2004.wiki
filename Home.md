@@ -35,6 +35,8 @@ Answer. C
   C. The struggle for financial stability
   D. The impact of growing up without a father figure
 Answer. D
+
+
 Coding 1. Ask for name between 1 and 10 letters
 Coding 2. Struggle with indentation
 Coding 3. Test len statements
@@ -46,15 +48,31 @@ Coding 8. Struggle To add 1 to my_number everytime I get a question right
 Coding 9. Fix it
 Coding 10. Add 2 lists answerlist = Answers that the players gave throughout the quiz. correctanswerlist = the correct answers for the quiz
 Coding 11. This works fine
-test 1: Try name over 10 characters 
-Code says to long under 10 characters please and asks you for name again
-test 2: Try name under 1 digit
-Code says to short at least 1 chaaracter please and asks you for name again
-test 3: Try a letter other than a b c d
-Code says lowercase or a b c d please and asks question again
-test 4: Try uppercase a b c d 
-Code says lowercase or a b c d please and asks question again
-test 5: Try a number
-Code says lowercase or a b c d please and asks question again
+
+
+test 1: Test type - boundary test 
+input - Try name over 10 characters
+expected output - it asks user to enter name again 
+output - Code says to long under 10 characters please and asks you for name again
+
+test 2: Test type - boundary test 
+input - Try name under 1 digit
+expected output - it asks user to enter name again 
+output - Code says to short at least 1 character please and asks you for name again
+
+test 3: Test type - Unexpected input 
+input - Try a letter other than a b c d
+expected output - asks the question again
+output - Code says lowercase or a b c d please and asks question again
+
+test 4: Test type - Expected input 
+input - Try uppercase a b c d 
+expected output - Code asks you to put it in lowercase
+output - Code says lowercase or a b c d please and asks question again
+
+test 5: Test type - Unexpected input 
+input - Try a number
+Expected - output code ask question again 
+output - Code says lowercase or a b c d please and asks question again
 
 
